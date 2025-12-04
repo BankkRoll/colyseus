@@ -7,7 +7,7 @@
   "typings": "./build/index.d.ts",
   "dependencies": {
     "@colyseus/core": "workspace:^",
-    "fast-json-patch": "^2.0.5",
+    "fast-json-patch": "^3.1.1",
     "fossil-delta": "^1.0.1",
     "msgpackr": "^1.9.1"
   },
